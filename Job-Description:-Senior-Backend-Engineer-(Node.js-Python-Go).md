@@ -62,7 +62,7 @@ As a Senior Backend Engineer at Sociail, you will:
 
 ## **How to Apply**
 
-Send your resume, a link to your portfolio (if applicable), and a brief introduction to **[Insert Email]** with the subject line:  
+Send your resume, a link to your portfolio (if applicable), and a brief introduction to **jobs@sociail.com** with the subject line:  
 **Senior Backend Engineer Application – [Your Name]**
 
 Let’s reimagine collaboration together. 🚀
