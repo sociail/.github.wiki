@@ -1,5 +1,3 @@
-# **Job Description: DevOps Engineer/Cloud Architect**
-
 **Company:** Sociail  
 **Location:** Remote / Hybrid  
 **Type:** Full-Time  
