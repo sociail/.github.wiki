@@ -63,7 +63,7 @@ As an AI/ML Engineer at Sociail, you will:
 
 ## **How to Apply**
 
-Send your resume and a brief introduction to **[Insert Email]** with the subject line:  
+Send your resume and a brief introduction to **jobs@sociail.com** with the subject line:  
 **AI/ML Engineer Application – [Your Name]**
 
 Let’s reimagine collaboration together. 🚀
