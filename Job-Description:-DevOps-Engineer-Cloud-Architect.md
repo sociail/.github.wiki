@@ -1,3 +1,5 @@
+# Job Description: DevOps Engineer / Cloud Architect
+
 **Company:** Sociail  
 **Location:** Remote / Hybrid  
 **Type:** Full-Time  
@@ -5,42 +7,45 @@
 ---
 
 ## **About Sociail**
-Sociail is an innovative AI startup on a mission to reimagine collaboration through AI. We’re building a cutting-edge platform that integrates multiple AI systems into a dynamic, real-time collaborative environment. As we prepare for beta and public launch, we’re looking for a skilled **DevOps Engineer/Cloud Architect** to ensure our infrastructure is reliable, scalable, and secure.
+
+Sociail is an innovative AI startup on a mission to reimagine collaboration through AI. We’re building a cutting-edge platform that integrates multiple AI systems into a dynamic, real-time collaborative environment. As we prepare for beta and public launch, we’re looking for a skilled **DevOps Engineer / Cloud Architect** to ensure our infrastructure is reliable, scalable, and secure.
 
 ---
 
 ## **What You’ll Do**
-As a DevOps Engineer/Cloud Architect at Sociail, you will:
 
-- **Design Infrastructure:** Architect, implement, and manage cloud-based infrastructure to support scalable, high-performance applications.
-- **Build CI/CD Pipelines:** Develop and maintain robust CI/CD pipelines for automated testing, integration, and deployment.
-- **Ensure Reliability:** Monitor and enhance system uptime, latency, and reliability with modern tools and practices.
-- **Automate Everything:** Implement infrastructure as code (IaC) using tools like Terraform or CloudFormation.
-- **Optimize Performance:** Analyze system performance and implement improvements for resource efficiency and cost optimization.
-- **Enhance Security:** Ensure compliance with best practices for securing cloud environments, data storage, and application pipelines.
-- **Collaborate:** Work with the engineering team to align DevOps strategies with development goals and product milestones.
+As a DevOps Engineer / Cloud Architect at Sociail, you will:
+
+- **Design and Manage Kubernetes Clusters:** Architect, implement, and maintain scalable and secure Kubernetes clusters for container orchestration.
+- **Optimize Kubernetes Deployments:** Develop best practices for deploying applications on Kubernetes, including resource allocation, scaling, and monitoring.
+- **Build CI/CD Pipelines:** Develop and maintain robust CI/CD pipelines integrated with Kubernetes for automated testing, integration, and deployment.
+- **Ensure Reliability:** Monitor and enhance system uptime, latency, and reliability, focusing on Kubernetes cluster performance and health.
+- **Automate Infrastructure:** Implement infrastructure as code (IaC) using tools like Terraform or CloudFormation, with an emphasis on automating Kubernetes resources.
+- **Enhance Security:** Ensure compliance with best practices for securing Kubernetes environments, cloud infrastructure, and application pipelines.
+- **Collaborate:** Work closely with the engineering team to align DevOps strategies with development goals and product milestones, leveraging Kubernetes expertise.
 
 ---
 
 ## **What We’re Looking For**
 
 - **5+ years of experience** in DevOps, cloud architecture, or related roles.
-- **Cloud Expertise:** Deep knowledge of cloud platforms (AWS, GCP, or Azure) and services (e.g., EC2, Kubernetes, Lambda, S3, BigQuery).
-- **Automation Skills:** Strong experience with infrastructure-as-code tools (Terraform, CloudFormation) and configuration management tools (Ansible, Chef, or Puppet).
-- **CI/CD Mastery:** Expertise with CI/CD tools like Jenkins, GitHub Actions, CircleCI, or GitLab CI.
-- **Containerization:** Proficiency in container technologies (Docker) and orchestration platforms (Kubernetes, ECS).
-- **Monitoring & Logging:** Experience with tools like Prometheus, Grafana, Datadog, or ELK Stack for system monitoring and observability.
-- **Security Focus:** Familiarity with security best practices for cloud architecture, DevSecOps principles, and compliance standards.
-- **Problem-Solver:** Ability to troubleshoot complex system issues and implement solutions in high-pressure environments.
+- **Kubernetes Mastery:** Deep knowledge and hands-on experience with Kubernetes for container orchestration and cluster management.
+- **Cloud Expertise:** Strong experience with cloud platforms (AWS, GCP, or Azure) and services relevant to Kubernetes deployments.
+- **Automation Skills:** Proficiency with infrastructure-as-code tools (Terraform, CloudFormation) and configuration management tools (Ansible, Chef, or Puppet), especially for Kubernetes.
+- **CI/CD Expertise:** Experience with CI/CD tools like GitHub Actions, CircleCI, or GitLab CI, and integrating them with Kubernetes workflows.
+- **Containerization:** Strong skills in container technologies (Docker) and deploying containerized applications using Kubernetes.
+- **Monitoring & Logging:** Familiarity with tools like Prometheus, Grafana, Datadog, or ELK Stack for monitoring Kubernetes clusters and applications.
+- **Security Focus:** Knowledge of best practices for securing Kubernetes clusters, including network policies, RBAC, and secrets management.
+- **Problem-Solver:** Ability to troubleshoot complex Kubernetes and cloud infrastructure issues in high-pressure environments.
 
 ---
 
 ## **Nice-to-Haves**
 
+- **Certification:** Certified Kubernetes Administrator (CKA) or similar certifications.
 - Experience with **serverless architectures** and event-driven design.
 - Knowledge of **real-time systems** and high-performance application deployment.
 - Background in supporting AI/ML pipelines or large-scale data processing systems.
-- Certification in cloud platforms (e.g., AWS Solutions Architect, Google Cloud Professional Engineer).
 
 ---
 
@@ -64,6 +69,6 @@ As a DevOps Engineer/Cloud Architect at Sociail, you will:
 ## **How to Apply**
 
 Send your resume and a brief introduction to **jobs@sociail.com** with the subject line:  
-**DevOps Engineer/Cloud Architect Application – [Your Name]**
+**DevOps Engineer / Cloud Architect Application – [Your Name]**
 
 Let’s reimagine collaboration together. 🚀
