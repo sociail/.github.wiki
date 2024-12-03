@@ -1,3 +1,5 @@
+# Job Description: Senior Backend Engineer (Python Go)
+
 **Company:** Sociail  
 **Location:** Remote / Hybrid  
 **Type:** Full-Time  
@@ -5,11 +7,13 @@
 ---
 
 ## **About Sociail**
+
 Sociail is an innovative AI startup on a mission to reimagine collaboration through AI. We’re building a cutting-edge platform that integrates multiple AI systems into a dynamic, real-time collaborative environment. As we scale, we’re looking for a passionate **Senior Backend Engineer** to join our team and help build the backbone of our groundbreaking technology.
 
 ---
 
 ## **What You’ll Do**
+
 As a Senior Backend Engineer at Sociail, you will:
 
 - **Develop Scalable Systems:** Design and implement robust, scalable backend architectures to power real-time collaboration and multi-AI integrations.
@@ -24,10 +28,10 @@ As a Senior Backend Engineer at Sociail, you will:
 
 ## **What We’re Looking For**
 
-- **5+ years of experience** in backend development, with expertise in **Node.js**, **Python**, or **Go**.
+- **5+ years of experience** in backend development, with expertise in **Python** and **Go**.
 - **Proficiency in API Design:** Experience building and maintaining RESTful and/or GraphQL APIs.
 - **Database Expertise:** Strong knowledge of relational databases (PostgreSQL/MySQL) and NoSQL systems (MongoDB, DynamoDB).
-- **Cloud Experience:** Proficiency with cloud platforms such as AWS, GCP, or Azure, and container orchestration tools like Kubernetes.
+- **Cloud Experience:** Proficiency with cloud platforms such as AWS, GCP, or Azure, and strong experience with container orchestration using **Kubernetes**.
 - **Performance Focus:** Experience with distributed systems, caching strategies (e.g., Redis), and performance tuning.
 - **Testing and Debugging:** Familiarity with unit testing, integration testing, and debugging complex systems.
 - **Team Player:** Strong communication skills and a collaborative mindset.
@@ -37,8 +41,8 @@ As a Senior Backend Engineer at Sociail, you will:
 ## **Nice-to-Haves**
 
 - Experience with **microservices architecture** and serverless frameworks.
-- Familiarity with **DevOps tools** for CI/CD (e.g., Jenkins, GitHub Actions).
-- Knowledge of real-time communication protocols (e.g., WebSockets, gRPC).
+- Familiarity with **DevOps tools** for CI/CD (e.g., GitHub Actions).
+- Knowledge of real-time communication protocols (e.g., WebSockets).
 - Background in **AI/ML-driven systems** or familiarity with integrating AI tools.
 
 ---
