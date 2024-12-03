@@ -58,9 +58,9 @@ As a DevOps Engineer / Cloud Architect at Sociail, you will:
 
 ## **Compensation**
 
-- Competitive salary and equity options.
-- Health and wellness benefits.
-- Flexible work arrangements.
+- Competitive salary
+- Potential for stock options
+- Flexible work arrangements
 
 ---
 
