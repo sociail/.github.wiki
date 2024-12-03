@@ -1,5 +1,3 @@
-# Job Description: Senior Backend Engineer (Python Go)
-
 **Company:** Sociail  
 **Location:** Remote / Hybrid  
 **Type:** Full-Time  
@@ -58,9 +56,9 @@ As a Senior Backend Engineer at Sociail, you will:
 
 ## **Compensation**
 
-- Competitive salary and equity options.
-- Health and wellness benefits.
-- Flexible work arrangements.
+- Competitive salary
+- Potential for stock options
+- Flexible work arrangements
 
 ---
 
